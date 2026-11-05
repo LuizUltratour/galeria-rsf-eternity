@@ -30,7 +30,8 @@ body { font-family:Inter,"Helvetica Neue",Arial,"Segoe UI",system-ui,sans-serif;
 
 /* ── Topo ── */
 .rsf-top { position:relative; display:flex; align-items:center; gap:clamp(14px,2vw,40px); background:linear-gradient(100deg,var(--brand-d) 0%,var(--brand) 55%,#C9805E 100%); color:#fff; padding:0 clamp(16px,2.4vw,40px) 0 0; min-height:clamp(84px,7.5vw,112px); border-bottom:6px solid var(--peach); flex-wrap:wrap; box-shadow:0 10px 30px rgba(110,55,32,.22); }
-.rsf-logo { align-self:stretch; display:flex; align-items:center; background:var(--brand-dd); padding:0 clamp(40px,4.5vw,76px) 0 clamp(20px,3vw,56px); clip-path:polygon(0 0,100% 0,calc(100% - 34px) 100%,0 100%); font-weight:900; font-size:clamp(36px,4.4vw,72px); letter-spacing:.01em; line-height:1; }
+.rsf-logo img { display:block; width:clamp(110px,9vw,160px); height:auto; }
+.rsf-logo { align-self:stretch; display:flex; align-items:center; background:var(--brand-dd); padding:0 clamp(40px,4.5vw,76px) 0 clamp(20px,3vw,56px); clip-path:polygon(0 0,100% 0,calc(100% - 34px) 100%,0 100%); }
 .rsf-titles { flex:1 1 300px; padding:14px 0; min-width:0; }
 .rsf-titles h1 { margin:0; font-size:clamp(22px,2.35vw,44px); font-weight:800; line-height:1.1; letter-spacing:-.005em; }
 .rsf-sub { margin:6px 0 0; font-size:clamp(12px,1vw,17px); letter-spacing:.2em; text-transform:uppercase; color:var(--peach-t); font-weight:500; }
@@ -138,7 +139,7 @@ body { font-family:Inter,"Helvetica Neue",Arial,"Segoe UI",system-ui,sans-serif;
 <body>
 <div class="rsf" id="painel">
   <header class="rsf-top">
-    <div class="rsf-logo" aria-hidden="true">RSF</div>
+    <div class="rsf-logo"><img src="assets/logo.png" alt="RSF"></div>
     <div class="rsf-titles">
       <h1>Andamento da Obra – Situação Atual</h1>
       <p class="rsf-sub">Eternity Residence</p>
